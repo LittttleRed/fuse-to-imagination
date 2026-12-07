@@ -1,0 +1,9 @@
+/workplace/
+
+# Local tools and operating-system files
+/node_modules/
+/.preview/
+__pycache__/
+.DS_Store
+Thumbs.db
+*.log

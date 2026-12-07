@@ -1,0 +1,215 @@
+/* Original, buildless layout inspired by the GCA / Nerfies project header. */
+:root {
+  color-scheme: light;
+  --title-color: #971919;
+  --text-color: #111111;
+  --muted-color: #53565a;
+  font-family: "Google Sans", "Avenir Next", "Segoe UI", Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: var(--text-color);
+}
+
+/* Keep unpublished resources hidden even when their layout uses flex. */
+[hidden] {
+  display: none !important;
+}
+
+.publication-header {
+  max-width: 1440px;
+  margin-inline: auto;
+  padding: 48px 32px 40px;
+  text-align: center;
+}
+
+.publication-title {
+  margin: 0 auto 34px;
+  color: var(--title-color);
+  font-size: clamp(2rem, 3.3vw, 3rem);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.22;
+  text-wrap: balance;
+}
+
+.publication-name,
+.publication-subtitle {
+  display: block;
+}
+
+.publication-authors {
+  margin-bottom: 10px;
+  font-size: 1.75rem;
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 1.7;
+}
+
+.author-row,
+.affiliation-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  column-gap: 0.28em;
+}
+
+.author,
+.affiliation {
+  display: inline-block;
+}
+
+sup {
+  position: relative;
+  top: -0.45em;
+  font-size: 0.7em;
+  line-height: 0;
+  vertical-align: baseline;
+}
+
+.author sup {
+  color: var(--muted-color);
+  margin-left: 0.04em;
+}
+
+.publication-affiliations {
+  color: var(--muted-color);
+  font-size: 1.625rem;
+  letter-spacing: -0.025em;
+  line-height: 1.8;
+}
+
+.affiliation-row {
+  column-gap: 0.65em;
+}
+
+.author-note {
+  margin: 4px 0 0;
+  color: var(--muted-color);
+  font-size: 1.375rem;
+  line-height: 1.6;
+}
+
+.publication-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 16px;
+}
+
+.resource-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 54px;
+  padding: 10px 28px;
+  border-radius: 14px;
+  background: #f2f2f2;
+  color: var(--muted-color);
+  font-size: 1.625rem;
+  line-height: 1.3;
+  text-decoration: none;
+}
+
+.resource-link:hover {
+  background: #e9e9e9;
+}
+
+.resource-link:focus-visible {
+  outline: 2px solid var(--title-color);
+  outline-offset: 4px;
+}
+
+.resource-link svg {
+  width: 26px;
+  height: 26px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+@media (max-width: 900px) {
+  .publication-header {
+    padding: 40px 24px 32px;
+  }
+
+  .publication-title {
+    margin-bottom: 26px;
+  }
+
+  .publication-authors {
+    font-size: 1.375rem;
+  }
+
+  .publication-affiliations {
+    font-size: 1.25rem;
+  }
+
+  .author-note {
+    font-size: 1.125rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .publication-header {
+    padding: 32px 18px;
+  }
+
+  .publication-title {
+    font-size: 2rem;
+    line-height: 1.2;
+    letter-spacing: -0.04em;
+  }
+
+  .publication-name {
+    margin-bottom: 8px;
+  }
+
+  .publication-subtitle {
+    font-size: 1.625rem;
+    line-height: 1.3;
+  }
+
+  .publication-authors {
+    font-size: 1.2rem;
+    line-height: 1.9;
+    letter-spacing: -0.025em;
+  }
+
+  .publication-affiliations {
+    margin-top: 14px;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    letter-spacing: -0.02em;
+  }
+
+  .affiliation-row {
+    display: contents;
+  }
+
+  .affiliation {
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .author-note {
+    margin-top: 12px;
+    font-size: 1rem;
+  }
+}
